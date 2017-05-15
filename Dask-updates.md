@@ -21,7 +21,7 @@ Running using dask-drmaa and sbatch script
 |  512 | 0.372389078|
 |  1024 |0.697139978 |
 
-
+![Images Vs TTC](https://github.com/Nitha94/dask-applications/blob/master/dask_plot.png)
 
 
 
