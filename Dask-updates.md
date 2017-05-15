@@ -7,6 +7,21 @@ While tensorflow remains responsible for all the actual training and scoring, Da
 Blob Detection: 
  Blobs are bright on dark or dark on bright regions in an image. One of the requirements in identifying seals on pack-ice images require the use of blob detectors to identify their presence. Determinant of Hessian (DoH) approach detects blobs by finding maximas in the matrix of the Determinant of Hessian of the image. This adds another layer of function to the image. 
 
+Running using dask-drmaa and sbatch script
+ Dask-drmaa library submits jobs to the slurm scheduler
+
+| Images  | Time to Completion |
+| ------------- | ------------- |
+|  16 | 0.011428118  |
+|  32 | 0.02549696  |
+|  64 | 0.049618959 |
+|  128 |   |
+|  256 | Content Cell  |
+|  512 | Content Cell  |
+|  1024 | Content Cell  |
+
+
+
 
 
 
