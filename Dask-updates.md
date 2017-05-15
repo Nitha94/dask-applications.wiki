@@ -10,16 +10,16 @@ Blob Detection:
 Running using dask-drmaa and sbatch script
  Dask-drmaa library submits jobs to the slurm scheduler
 
-Client: scheduler='tcp://smic284:8786' processes=40 cores=40
+
 | Images  | Time to Completion |
 | ------------- | ------------- |
 |  16 | 0.01142811  |
 |  32 | 0.02549696  |
 |  64 | 0.04961895 |
-|  128 | 0.0996630 |
-|  256 | 0.1891200 |
-|  512 |  0.368876 |
-|  1024 | 0.884533 |
+|  12 | 0.0996630 |
+|  25 | 0.1891200 |
+|  51 |  0.368876 |
+|  10 | 0.884533 |
 
 
 
