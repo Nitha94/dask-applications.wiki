@@ -21,6 +21,7 @@ Running using dask-drmaa and sbatch script
 |  512 | 0.372389078|
 |  1024 |0.697139978 |
 
+![](https://drive.google.com/drive/folders/0Byt5-2GJR6g8MVdCQm5WVzBHSjA)
 
 
 
