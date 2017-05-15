@@ -10,7 +10,7 @@ Blob Detection:
 Running using dask-drmaa and sbatch script
  Dask-drmaa library submits jobs to the slurm scheduler
 
-
+Chunked into groups of four
 | Images  | Time to Completion |
 | ------------- | ------------- |
 |  16 | 0.01142811  |
@@ -18,8 +18,9 @@ Running using dask-drmaa and sbatch script
 |  64 | 0.04961895 |
 |  128 | 0.0996630 |
 |  256 | 0.1891200 |
-|  512 |  0.368876 |
+|  512 |  0.372389078|
 |  1024 | 0.884533 |
+
 
 
 
